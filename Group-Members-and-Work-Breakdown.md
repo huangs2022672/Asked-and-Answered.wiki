@@ -6,13 +6,11 @@
 * Leo Cao (Flex Developer)
 
 ## Day 1 (Monday)
-### User auth, seed database
-* Generate db/models / User auth → Tai/Leo
-* Frontend Routes → Sammy
-* Backend Routes → Sammy
-* Database Schema → Ariel
-* State → Ariel
-* Splash/Login → Sammy/Ariel
+### User auth
+* Backend - Tai/Leo
+* Frontend - Sammy/Ariel
+* Complete proposal - Sammy/Ariel
+* Splash/Login
 
 ## Day 2 (Tuesday)
 ### Questions CRUD
